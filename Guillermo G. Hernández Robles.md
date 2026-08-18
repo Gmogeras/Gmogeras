@@ -179,6 +179,6 @@ https://github.com/gmogeras
 
 ### LinkedIn
 
-ADD_LINKEDIN_URL
+https://www.linkedin.com/in/guillermo-gerardo-hernandez-robles-82a180342/
 
 # From genomic data to evolutionary insight.
